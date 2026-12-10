@@ -1,0 +1,49 @@
+index,task,crop,BA
+GNDVI_mean,5 classes,winter wheat 1,0.52625
+GNDVI_mean,5 classes,winter wheat 2,0.288125
+GNDVI_mean,5 classes,soybeans,0.4849999999999999
+GNDVI_mean,5 classes,potatoes,0.503125
+GNDVI_mean,5 classes,grass-clover 1,0.43375
+GNDVI_mean,5 classes,grass-clover 2,0.42625
+GNDVI_mean,organic vs CONFYM,winter wheat 1,0.8375
+GNDVI_mean,organic vs CONFYM,winter wheat 2,0.6390625
+GNDVI_mean,organic vs CONFYM,soybeans,0.8
+GNDVI_mean,organic vs CONFYM,potatoes,0.73984375
+GNDVI_mean,organic vs CONFYM,grass-clover 1,0.6875
+GNDVI_mean,organic vs CONFYM,grass-clover 2,0.765625
+SAVI_mean,5 classes,winter wheat 1,0.5275000000000001
+SAVI_mean,5 classes,winter wheat 2,0.38375000000000004
+SAVI_mean,5 classes,soybeans,0.37374999999999997
+SAVI_mean,5 classes,potatoes,0.4856249999999999
+SAVI_mean,5 classes,grass-clover 1,0.42874999999999996
+SAVI_mean,5 classes,grass-clover 2,0.48374999999999996
+SAVI_mean,organic vs CONFYM,winter wheat 1,0.75
+SAVI_mean,organic vs CONFYM,winter wheat 2,0.64453125
+SAVI_mean,organic vs CONFYM,soybeans,0.809375
+SAVI_mean,organic vs CONFYM,potatoes,0.81875
+SAVI_mean,organic vs CONFYM,grass-clover 1,0.578125
+SAVI_mean,organic vs CONFYM,grass-clover 2,0.684375
+MSAVI_mean,5 classes,winter wheat 1,0.503125
+MSAVI_mean,5 classes,winter wheat 2,0.40375000000000005
+MSAVI_mean,5 classes,soybeans,0.37124999999999997
+MSAVI_mean,5 classes,potatoes,0.485
+MSAVI_mean,5 classes,grass-clover 1,0.40750000000000003
+MSAVI_mean,5 classes,grass-clover 2,0.49625
+MSAVI_mean,organic vs CONFYM,winter wheat 1,0.7703125
+MSAVI_mean,organic vs CONFYM,winter wheat 2,0.66171875
+MSAVI_mean,organic vs CONFYM,soybeans,0.80625
+MSAVI_mean,organic vs CONFYM,potatoes,0.796875
+MSAVI_mean,organic vs CONFYM,grass-clover 1,0.609375
+MSAVI_mean,organic vs CONFYM,grass-clover 2,0.675
+EVI_mean,5 classes,winter wheat 1,0.4875000000000001
+EVI_mean,5 classes,winter wheat 2,0.303125
+EVI_mean,5 classes,soybeans,0.3374999999999999
+EVI_mean,5 classes,potatoes,0.490625
+EVI_mean,5 classes,grass-clover 1,0.39875000000000005
+EVI_mean,5 classes,grass-clover 2,0.5400000000000001
+EVI_mean,organic vs CONFYM,winter wheat 1,0.7375
+EVI_mean,organic vs CONFYM,winter wheat 2,0.66953125
+EVI_mean,organic vs CONFYM,soybeans,0.8109375
+EVI_mean,organic vs CONFYM,potatoes,0.7671875
+EVI_mean,organic vs CONFYM,grass-clover 1,0.559375
+EVI_mean,organic vs CONFYM,grass-clover 2,0.4953125
