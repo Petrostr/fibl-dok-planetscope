@@ -1,3 +1,34 @@
+<p align="center">
+  <a href="https://www.survey.ntua.gr/en/departments-and-laboratories/department-of-topography/laboratory-of-remote-sensisng">
+    <img src="assets/logo_rslab_ntua.png" height="90" alt="Remote Sensing Laboratory, National Technical University of Athens">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.survey.ntua.gr/en/departments-and-laboratories/department-of-topography/laboratory-of-remote-sensisng">Remote Sensing Laboratory</a> ·
+  School of Rural, Surveying and Geoinformatics Engineering ·
+  National Technical University of Athens
+</p>
+
+<p align="center">
+  <a href="https://orcid.org/0009-0002-5954-1162"><img src="https://img.shields.io/badge/ORCID-0009--0002--5954--1162-a6ce39" alt="ORCID"></a>
+  <a href="https://colab.research.google.com/github/Petrostr/fibl-dok-planetscope/blob/revision-2026-11/revision_2026-11/notebooks/FIBL_revision_analysis_v07_2026-12-10.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+</p>
+
+<table>
+  <tr>
+    <td width="33%"><img src="assets/dok_photo_1.jpg" alt="General view of the DOK trial"></td>
+    <td width="33%"><img src="assets/dok_photo_2.jpg" alt="Potatoes in the DOK trial"></td>
+    <td width="33%"><img src="assets/dok_photo_3.jpg" alt="Winter wheat in the DOK trial"></td>
+  </tr>
+</table>
+<p align="center"><sub>The <a href="https://www.fibl.org/en/locations/switzerland/departments/soil-sciences/bw-projekte/dok-trial">FiBL DOK long-term trial</a> near Therwil, Switzerland, field visit on 17 June 2026: general view, potatoes and winter wheat. Photos: Petros Stratis.</sub></p>
+
+<p align="center">
+  <img src="assets/dok_study_area_map.jpg" width="90%" alt="Study area: location of the FiBL DOK trial and its 96 plots by farming system">
+</p>
+<p align="center"><sub>Study area: (a) location of the FiBL DOK trial west of Therwil, Basel-Landschaft, Switzerland; (b) the 96 plots coloured by farming system. Base maps: (a) &copy; OpenStreetMap contributors; (b) SWISSIMAGE &copy; swisstopo. Plot boundaries digitised for this study.</sub></p>
+
 # FiBL DOK PlanetScope Farming-System Classification
 
 Code and data accompanying:
