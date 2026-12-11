@@ -11,7 +11,12 @@
 </p>
 
 <p align="center">
-  <a href="https://orcid.org/0009-0002-5954-1162"><img src="https://img.shields.io/badge/ORCID-0009--0002--5954--1162-a6ce39" alt="ORCID"></a>
+  <a href="https://orcid.org/0009-0002-5954-1162"><img src="https://img.shields.io/badge/ORCID-P._Stratis-a6ce39" alt="ORCID P. Stratis"></a>
+  <a href="https://orcid.org/0000-0002-5420-0900"><img src="https://img.shields.io/badge/ORCID-P._Kolokoussis-a6ce39" alt="ORCID P. Kolokoussis"></a>
+  <a href="https://orcid.org/0000-0003-1699-6714"><img src="https://img.shields.io/badge/ORCID-V._Andronis-a6ce39" alt="ORCID V. Andronis"></a>
+  <a href="https://orcid.org/0000-0001-8730-6245"><img src="https://img.shields.io/badge/ORCID-K._Karantzalos-a6ce39" alt="ORCID K. Karantzalos"></a>
+  <a href="https://orcid.org/0000-0002-9757-3600"><img src="https://img.shields.io/badge/ORCID-D._Argialas-a6ce39" alt="ORCID D. Argialas"></a>
+  <br>
   <a href="https://colab.research.google.com/github/Petrostr/fibl-dok-planetscope/blob/revision-2026-11/revision_2026-11/notebooks/FIBL_revision_analysis_v07_2026-12-10.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
 </p>
 
