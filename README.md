@@ -103,6 +103,14 @@ If you use this code or data, please cite the manuscript above.
 Petros Stratis — stratisaua@mail.ntua.gr
 Remote Sensing Laboratory, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens
 
-## Acknowledgements
+## Funding and acknowledgements
 
-This research was supported by the Hellenic Foundation for Research and Innovation (H.F.R.I.) under the 4th Call for H.F.R.I. PhD Fellowships, Fellowship Number 011270. The authors thank the Research Institute of Organic Agriculture (FiBL) for the DOK trial data.
+<p>
+  <a href="https://www.survey.ntua.gr/en/departments-and-laboratories/department-of-topography/laboratory-of-remote-sensisng"><img src="assets/logo_rslab_ntua.png" height="60" alt="Remote Sensing Laboratory, NTUA"></a>
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/logo_hfri.jpeg" height="60" alt="Hellenic Foundation for Research and Innovation (H.F.R.I.)">
+</p>
+
+This research was supported by the Hellenic Foundation for Research and Innovation (H.F.R.I.) under the 4th Call for H.F.R.I. PhD Fellowships (Fellowship Number: 011270).
+
+The authors acknowledge the Research Institute of Organic Agriculture FiBL for the availability of information related to the [DOK long-term experiment](https://www.fibl.org/en/locations/switzerland/departments/soil-sciences/bw-projekte/dok-trial).
