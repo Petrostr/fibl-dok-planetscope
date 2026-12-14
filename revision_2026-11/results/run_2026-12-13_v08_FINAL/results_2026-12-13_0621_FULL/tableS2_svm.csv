@@ -1,0 +1,19 @@
+task,crop,RF_BA,SVM_BA,perm_p
+5 classes,winter wheat 1,0.517,0.5,0.005
+5 classes,winter wheat 2,0.386,0.425,0.005
+5 classes,soybeans,0.512,0.6,0.005
+5 classes,potatoes,0.464,0.475,0.005
+5 classes,grass-clover 1,0.406,0.425,0.01
+5 classes,grass-clover 2,0.445,0.325,0.11
+organic vs CONFYM,winter wheat 1,0.794,0.797,0.01
+organic vs CONFYM,winter wheat 2,0.687,0.672,0.04
+organic vs CONFYM,soybeans,0.811,0.719,0.085
+organic vs CONFYM,potatoes,0.813,0.75,0.005
+organic vs CONFYM,grass-clover 1,0.534,0.562,0.29
+organic vs CONFYM,grass-clover 2,0.658,0.562,0.41
+organic vs CONFYM+CONMIN,winter wheat 1,0.724,0.625,0.06
+organic vs CONFYM+CONMIN,winter wheat 2,0.723,0.641,0.03
+organic vs CONFYM+CONMIN,soybeans,0.671,0.75,0.01
+organic vs CONFYM+CONMIN,potatoes,0.808,0.771,0.005
+organic vs CONFYM+CONMIN,grass-clover 1,0.462,0.448,0.675
+organic vs CONFYM+CONMIN,grass-clover 2,0.492,0.365,0.885

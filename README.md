@@ -17,7 +17,7 @@
   <a href="https://orcid.org/0000-0001-8730-6245"><img src="https://img.shields.io/badge/ORCID-K._Karantzalos-a6ce39" alt="ORCID K. Karantzalos"></a>
   <a href="https://orcid.org/0000-0002-9757-3600"><img src="https://img.shields.io/badge/ORCID-D._Argialas-a6ce39" alt="ORCID D. Argialas"></a>
   <br>
-  <a href="https://colab.research.google.com/github/Petrostr/fibl-dok-planetscope/blob/revision-2026-11/revision_2026-11/notebooks/FIBL_revision_analysis_v07_2026-12-10.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+  <a href="https://colab.research.google.com/github/Petrostr/fibl-dok-planetscope/blob/revision-2026-11/revision_2026-11/notebooks/FIBL_revision_analysis_v08_RUN_2026-12-13.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
 </p>
 
 <table>
