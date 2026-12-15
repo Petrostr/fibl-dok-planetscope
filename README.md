@@ -1,8 +1,9 @@
 # FiBL DOK PlanetScope Farming-System Classification
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25105242.svg)](https://doi.org/10.5281/zenodo.25105242)
 
 Code and data accompanying:
 
-> Stratis, P., Kolokoussis, P., Karantzalos, K., Argialas, D. (2026). *Remote Sensing Detection of Management-Related Spectral Patterns in a Long-Term Organic, Biodynamic and Conventional Farming Systems Experiment Using PlanetScope Time Series.* Submitted to *Precision Agriculture* (Springer), PANGEOS special issue.
+> Stratis, P., Kolokoussis, P., Andronis, V., Karantzalos, K., Argialas, D. (2026). *Remote Sensing Detection of Management-Related Spectral Patterns in a Long-Term Organic, Biodynamic, and Conventional Farming Systems Experiment Using PlanetScope Time Series.* Submitted to *Precision Agriculture* (Springer), PANGEOS special issue.
 
 ## Overview
 
